@@ -45,15 +45,12 @@ The full study is in the notebook: classical baselines → U-Net → loss compar
 ## Project structure
 ```
 .
-├── notebooks/nuclei_unet_project_pro.ipynb   # full study with outputs
+├── nuclei_unet_Notebook.ipynb   # full study with outputs
 ├── src/nucleiseg/                            # data, model, losses, metrics, training, inference
 ├── app/
 │   ├── main.py                               # FastAPI web app
 │   └── models/nuclei_unet.onnx               # INT8 model (1.9 MB)
-├── streamlit_app.py  +  core.py              # NucleiSeg Studio (Streamlit GUI)
-├── results/baseline_params.json
-├── runs/<loss>/history.json                  # training curves (+ runs/bce_dice/best.pt)
-├── docs/screenshots/
+├── GUI.py  +  core.py              # NucleiSeg Studio (Streamlit GUI)
 ├── requirements.txt  /  requirements-gui.txt
 └── README.md
 ```
