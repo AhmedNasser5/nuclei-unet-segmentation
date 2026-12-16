@@ -69,7 +69,7 @@ pip install -r requirements.txt
 ## Usage
 **1. Streamlit app (recommended)**
 ```bash
-streamlit run streamlit_app.py
+streamlit run GUI.py
 ```
 Open http://localhost:8501, then upload a microscopy image. If `app/models/nuclei_unet.onnx` is missing, the sidebar asks you to upload it.
 
@@ -114,3 +114,5 @@ python -m nucleiseg.train --loss bce_dice --epochs 40
 Code released under the MIT License (add a `LICENSE` file). Data: BBBC038 (CC0). U-Net: Ronneberger et al., 2015.
 
 **Author:** Ahmed Nasser
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Nasser-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-nasser-sayed-897445263)
