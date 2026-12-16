@@ -1,0 +1,15 @@
+# Full project (notebook + training + apps)
+numpy
+pandas
+scipy
+scikit-image
+opencv-python-headless
+matplotlib
+torch
+onnxruntime
+jupyter
+streamlit>=1.50
+plotly
+fastapi
+uvicorn
+python-multipart
