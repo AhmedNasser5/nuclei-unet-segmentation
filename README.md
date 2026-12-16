@@ -12,7 +12,7 @@
 
 <sub>Pooled pixel metrics on the 50 held-out test images.</sub>
 
-![NucleiSeg Studio](Screens/S1.png)
+![NucleiSeg Studio](U_Net.png)
 
 </div>
 
